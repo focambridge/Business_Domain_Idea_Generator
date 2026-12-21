@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idea Generator</title>
+<meta name="claude:search" content="A one-armed bandit style idea generator for any business domain, driven by a JSON domain file. Pull the lever or press Spin and the reels (each can be blocked with a red X or locked with a padlock) of business conditions stop one by one; five product ideas built from the line-up appear as buttons, and each opens a proof-of-concept brief to copy. Light slate-blue cabinet with glass-fronted white reels and a muted blue spin button.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <section class="machine" aria-label="Idea Generator slot machine">
+    <div class="cabinet">
+      <header class="marquee">
+        <h1 id="title">Idea Generator</h1>
+        <p id="tagline">Reels of business conditions. One spin, a handful of ideas.</p>
+      </header>
+      <div class="bank" id="bank" aria-live="off"></div>
+      <div class="deck">
+        <button class="spin" id="spin" type="button" disabled>Spin</button>
+        <button class="demo" id="demo" type="button" aria-pressed="true"><span class="sw" aria-hidden="true"></span><span><b>DEMO READY</b><small>On: simple one-page demos</small></span></button>
+        <p class="hint" id="status">Loading reels…</p>
+        <button class="link" id="openSettings" type="button">Idea engine</button>
+        <button class="link" id="openLoader" type="button">Domain file</button>
+      </div>
+      <button class="lever" id="lever" type="button" aria-label="Pull the lever to spin" disabled>
+        <span class="plate"></span><span class="rod"></span><span class="ball"></span>
+      </button>
+    </div>
+  </section>
+
+  <div class="loadbox" id="loadbox" hidden>
+    <p><b>Load a domain file.</b> The reels come from a JSON file that describes one business domain. Put yours beside <code>index.html</code> as <code>idea-generator-data.json</code> (it is kept out of git), open the page with <code>?data=path/to/file.json</code>, or choose a file here. <code>docs/DOMAIN-FILE-GUIDE.md</code> explains how to write one.</p>
+    <div class="row">
+      <input type="file" id="dataFile" accept=".json,application/json" aria-label="Choose a domain file">
+      <button type="button" class="ghost" id="loadExample">Try the healthcare example</button>
+    </div>
+  </div>
+
+  <section class="ideas" id="ideas" hidden aria-live="polite">
+    <div class="ideas-head">
+      <h2 id="ideasTitle">Five ideas from this line-up</h2>
+      <p class="source" id="source"></p>
+    </div>
+    <div class="idea-grid" id="ideaGrid"></div>
+    <article class="detail" id="detail" hidden></article>
+  </section>
+</main>
+
+<dialog id="settings">
+  <form method="dialog" id="settingsForm">
+    <h2>Idea engine</h2>
+    <p id="engineState"></p>
+    <div id="keyFields">
+      <label for="apiKey">Anthropic API key</label>
+      <input id="apiKey" type="password" autocomplete="off" placeholder="sk-ant-…">
+      <label for="model">Model</label>
+      <input id="model" type="text" value="claude-opus-5-5">
+      <p class="small">The key is kept in this browser only and sent only to api.anthropic.com. Without a key the machine writes offline drafts from templates.</p>
+    </div>
+    <div class="row">
+      <button type="button" class="ghost" id="clearKey">Remove key</button>
+      <button type="submit" class="primary" id="saveKey">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

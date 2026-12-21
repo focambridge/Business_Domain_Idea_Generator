@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "name": "Idea Generator: example healthcare domain",
+    "version": "1.0.0",
+    "description": "A small, fictional example domain file for the Idea Generator. Replace it with your own.",
+    "domain": {
+      "title": "Healthcare Idea Generator",
+      "subject": "digital health and care services",
+      "organisation": "",
+      "assetsLabel": "Assets to build on",
+      "language": "British English",
+      "context": "Ideas should be realistic for a publicly funded health system and should put patient safety first."
+    },
+    "usage": {
+      "ideasPerSpin": 5
+    }
+  },
+  "categories": [
+    {
+      "id": "setting",
+      "name": "Care setting",
+      "reelLabel": "Setting",
+      "description": "Where the care or service happens.",
+      "icon": "building",
+      "conditions": [
+        {
+          "id": "setting.hospital-ward",
+          "label": "Hospital ward",
+          "detail": "Inpatients under round-the-clock nursing care."
+        },
+        {
+          "id": "setting.gp-surgery",
+          "label": "GP surgery",
+          "detail": "Primary care with short, booked appointments."
+        },
+        {
+          "id": "setting.patient-s-home",
+          "label": "Patient's home",
+          "detail": "Care delivered or supported at home."
+        },
+        {
+          "id": "setting.community-pharmacy",
+          "label": "Community pharmacy",
+          "detail": "High-street pharmacy with walk-in advice."
+        },
+        {
+          "id": "setting.emergency-department",
+          "label": "Emergency department",
+          "detail": "High pressure, unplanned, time-critical care."
+        },
+        {
+          "id": "setting.care-home",
+          "label": "Care home",
+          "detail": "Long-term residential care for older people."
+        },
+        {
+          "id": "setting.outpatient-clinic",
+          "label": "Outpatient clinic",
+          "detail": "Planned specialist appointments and follow-ups."
+        },
+        {
+          "id": "setting.remote-and-rural-area",
+          "label": "Remote and rural area",
+          "detail": "Long travel times and patchy connectivity."
+        }
+      ]
+    },
+    {
+      "id": "user",
+      "name": "Primary user",
+      "reelLabel": "User",
+      "description": "The person the product is mainly for.",
+      "icon": "person",
+      "conditions": [
+        {
+          "id": "user.newly-diagnosed-patient",
+          "label": "Newly diagnosed patient",
+          "detail": "Learning to live with a long-term condition."
+        },
+        {
+          "id": "user.unpaid-carer",
+          "label": "Unpaid carer",
+          "detail": "A family member or friend who looks after someone."
+        },
+        {
+          "id": "user.ward-nurse",
+          "label": "Ward nurse",
+          "detail": "Clinical staff with very little spare time."
+        },
+        {
+          "id": "user.junior-doctor",
+          "label": "Junior doctor",
+          "detail": "Rotating, learning fast, under pressure."
+        },
+        {
+          "id": "user.practice-receptionist",
+          "label": "Practice receptionist",
+          "detail": "First point of contact, managing demand."
+        },
+        {
+          "id": "user.older-adult-living-alone",
+          "label": "Older adult living alone",
+          "detail": "May have low digital confidence."
+        },
+        {
+          "id": "user.teenager",
+          "label": "Teenager",
+          "detail": "Wants privacy and a tone that does not talk down."
+        },
+        {
+          "id": "user.community-pharmacist",
+          "label": "Community pharmacist",
+          "detail": "Gives advice and manages repeat medicines."
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "name": "Unmet need",
+      "reelLabel": "Need",
+      "description": "The problem the idea must solve.",
+      "icon": "target",
+      "conditions": [
+        {
+          "id": "need.shorter-waits",
+          "label": "Shorter waits",
+          "detail": "Less time between asking for help and getting it."
+        },
+        {
+          "id": "need.fewer-missed-appointments",
+          "label": "Fewer missed appointments",
+          "detail": "People turn up, or cancel in good time."
+        },
+        {
+          "id": "need.taking-medicines-as-prescribed",
+          "label": "Taking medicines as prescribed",
+          "detail": "Right dose, right time, every time."
+        },
+        {
+          "id": "need.less-paperwork-for-staff",
+          "label": "Less paperwork for staff",
+          "detail": "Give clinical time back to patients."
+        },
+        {
+          "id": "need.safer-handovers",
+          "label": "Safer handovers",
+          "detail": "Nothing is lost between shifts or services."
+        },
+        {
+          "id": "need.earlier-warning-signs",
+          "label": "Earlier warning signs",
+          "detail": "Spot deterioration before it becomes urgent."
+        },
+        {
+          "id": "need.understanding-a-diagnosis",
+          "label": "Understanding a diagnosis",
+          "detail": "Plain-language explanations people trust."
+        },
+        {
+          "id": "need.less-loneliness",
+          "label": "Less loneliness",
+          "detail": "Regular, meaningful human contact."
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "name": "Delivery channel",
+      "reelLabel": "Channel",
+      "description": "How the product reaches its users.",
+      "icon": "shop",
+      "conditions": [
+        {
+          "id": "channel.mobile-web-app",
+          "label": "Mobile web app",
+          "detail": "Works in the phone browser, no install."
+        },
+        {
+          "id": "channel.sms-only",
+          "label": "SMS only",
+          "detail": "Plain text messages, any phone."
+        },
+        {
+          "id": "channel.tablet-at-the-bedside",
+          "label": "Tablet at the bedside",
+          "detail": "A shared device on the ward."
+        },
+        {
+          "id": "channel.voice-assistant",
+          "label": "Voice assistant",
+          "detail": "Speak and listen, no screen needed."
+        },
+        {
+          "id": "channel.printed-pack-with-a-qr-code",
+          "label": "Printed pack with a QR code",
+          "detail": "Paper first, digital as an extra."
+        },
+        {
+          "id": "channel.clinician-dashboard",
+          "label": "Clinician dashboard",
+          "detail": "A desktop view for staff."
+        },
+        {
+          "id": "channel.wearable-device",
+          "label": "Wearable device",
+          "detail": "Data from a watch or sensor."
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Enabling technology",
+      "reelLabel": "Technology",
+      "description": "The technology the idea must make central use of.",
+      "icon": "chip",
+      "conditions": [
+        {
+          "id": "technology.generative-ai-assistant",
+          "label": "Generative AI assistant",
+          "detail": "Drafts, explains or summarises, with a human check."
+        },
+        {
+          "id": "technology.simple-rules-engine",
+          "label": "Simple rules engine",
+          "detail": "Transparent if-this-then-that logic."
+        },
+        {
+          "id": "technology.remote-monitoring",
+          "label": "Remote monitoring",
+          "detail": "Readings sent from home to a care team."
+        },
+        {
+          "id": "technology.speech-to-text",
+          "label": "Speech to text",
+          "detail": "Turns spoken notes into structured text."
+        },
+        {
+          "id": "technology.shared-care-record",
+          "label": "Shared care record",
+          "detail": "One view of the patient across services."
+        },
+        {
+          "id": "technology.no-new-technology",
+          "label": "No new technology",
+          "detail": "Redesign the process with what already exists."
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "name": "Business model",
+      "reelLabel": "Model",
+      "description": "Who pays, and how.",
+      "icon": "tag",
+      "conditions": [
+        {
+          "id": "model.health-system-licence",
+          "label": "Health system licence",
+          "detail": "Bought centrally for many sites."
+        },
+        {
+          "id": "model.pay-per-patient",
+          "label": "Pay per patient",
+          "detail": "Priced on the number of people supported."
+        },
+        {
+          "id": "model.employer-benefit",
+          "label": "Employer benefit",
+          "detail": "Paid by employers for their staff."
+        },
+        {
+          "id": "model.free-with-sponsorship",
+          "label": "Free with sponsorship",
+          "detail": "Funded by a charity or partner."
+        },
+        {
+          "id": "model.insurance-reimbursed",
+          "label": "Insurance reimbursed",
+          "detail": "Paid for by a health insurer."
+        },
+        {
+          "id": "model.consumer-subscription",
+          "label": "Consumer subscription",
+          "detail": "The user pays a small monthly fee."
+        }
+      ]
+    },
+    {
+      "id": "constraint",
+      "name": "Constraint",
+      "reelLabel": "Constraint",
+      "description": "A limit the idea must work within.",
+      "icon": "shield",
+      "conditions": [
+        {
+          "id": "constraint.must-work-offline",
+          "label": "Must work offline",
+          "detail": "No guaranteed connection."
+        },
+        {
+          "id": "constraint.no-new-staff-training",
+          "label": "No new staff training",
+          "detail": "Usable on day one without a course."
+        },
+        {
+          "id": "constraint.accessible-to-people-with-low-vision",
+          "label": "Accessible to people with low vision",
+          "detail": "Large text, screen-reader friendly."
+        },
+        {
+          "id": "constraint.works-in-several-languages",
+          "label": "Works in several languages",
+          "detail": "For a multilingual population."
+        },
+        {
+          "id": "constraint.no-personal-data-leaves-the-device",
+          "label": "No personal data leaves the device",
+          "detail": "Privacy by design."
+        },
+        {
+          "id": "constraint.under-five-minutes-a-day",
+          "label": "Under five minutes a day",
+          "detail": "Fits into a busy routine."
+        }
+      ]
+    },
+    {
+      "id": "metric",
+      "name": "Success metric",
+      "reelLabel": "Metric",
+      "description": "How success will be judged.",
+      "icon": "chart",
+      "conditions": [
+        {
+          "id": "metric.fewer-readmissions",
+          "label": "Fewer readmissions",
+          "detail": "People do not come back within 30 days."
+        },
+        {
+          "id": "metric.staff-minutes-saved",
+          "label": "Staff minutes saved",
+          "detail": "Measured per shift or per patient."
+        },
+        {
+          "id": "metric.patient-satisfaction",
+          "label": "Patient satisfaction",
+          "detail": "Measured with a short survey."
+        },
+        {
+          "id": "metric.missed-appointments",
+          "label": "Missed appointments",
+          "detail": "The rate drops over a quarter."
+        },
+        {
+          "id": "metric.time-to-treatment",
+          "label": "Time to treatment",
+          "detail": "From first contact to first treatment."
+        }
+      ]
+    }
+  ]
+}

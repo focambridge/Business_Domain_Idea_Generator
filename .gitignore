@@ -1,0 +1,9 @@
+# Domain files hold your own (often confidential) business data. Keep them local.
+idea-generator-data.json
+data/
+*.private.json
+
+# OS and editor clutter
+.DS_Store
+.vscode/
+.idea/

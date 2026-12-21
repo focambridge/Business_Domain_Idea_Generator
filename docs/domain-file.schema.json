@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Idea Generator domain file",
+  "description": "Describes one business domain for the Idea Generator. See docs/DOMAIN-FILE-GUIDE.md.",
+  "type": "object",
+  "required": ["categories"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "version": {"type": "string"},
+        "description": {"type": "string"},
+        "domain": {
+          "type": "object",
+          "properties": {
+            "title": {"type": "string", "description": "Heading on the machine and browser tab."},
+            "tagline": {"type": "string", "description": "Line under the heading."},
+            "subject": {"type": "string", "description": "What the ideas are for, e.g. 'digital health and care services'."},
+            "organisation": {"type": "string", "description": "Who the ideas are for. Leave empty for a generic machine."},
+            "ideaRole": {"type": "string", "description": "Who Claude plays when writing ideas."},
+            "briefRole": {"type": "string", "description": "Who Claude plays when writing a POC brief."},
+            "assetsLabel": {"type": "string", "description": "Label for the assets an idea builds on."},
+            "language": {"type": "string", "description": "Language and spelling for the output."},
+            "context": {"type": "string", "description": "Background Claude should know about the domain."}
+          },
+          "additionalProperties": true
+        },
+        "usage": {
+          "type": "object",
+          "properties": {
+            "ideasPerSpin": {"type": "integer", "minimum": 1, "maximum": 10},
+            "promptTemplate": {"type": "string"}
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "conditions"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+          "name": {"type": "string"},
+          "reelLabel": {"type": "string", "description": "Short label shown above the reel (1 to 2 words)."},
+          "description": {"type": "string"},
+          "icon": {"enum": ["cap","globe","coin","target","person","shop","book","compass","chip","tag","scales","board","clock","bars","chart","heart","shield","building","people","gear","leaf","sparkle"]},
+          "defaultWeight": {"type": "number", "minimum": 0},
+          "conditions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["label"],
+              "properties": {
+                "id": {"type": "string"},
+                "label": {"type": "string", "description": "Shown on the reel. Keep it under about 40 characters."},
+                "detail": {"type": "string", "description": "One sentence for Claude. Not shown on the reel."},
+                "weight": {"type": "number", "minimum": 0},
+                "tags": {"type": "array", "items": {"type": "string"}}
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

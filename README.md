@@ -56,3 +56,7 @@ The ideas prompt is built from `meta.domain` in the domain file (or your own `me
 - `app.js`: data loading, reels, spin animation, idea engines, brief rendering
 - `docs/`: domain file guide and schema
 - `examples/`: example domain file
+
+## Licence
+
+MIT © 2026 YOUR NAME. See [LICENSE](LICENSE).
